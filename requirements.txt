@@ -1,0 +1,5 @@
+pytest>=8.0
+pytest-playwright>=0.5
+requests>=2.31
+jsonschema>=4.21
+pytest-html>=4.1
