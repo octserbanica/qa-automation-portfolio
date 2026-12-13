@@ -1,5 +1,7 @@
 # QA Automation Portfolio: Python, Pytest, Playwright, REST API
 
+[![tests](https://github.com/octserbanica/qa-automation-portfolio/actions/workflows/tests.yml/badge.svg)](https://github.com/octserbanica/qa-automation-portfolio/actions/workflows/tests.yml)
+
 A compact test automation framework showing how I structure UI and API test suites for real projects.
 It runs against two public practice targets, so anyone can clone it and run it:
 
